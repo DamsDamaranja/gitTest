@@ -1,0 +1,23 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, Arial, sans-serif; color: #111; }
+.hero {
+  background: linear-gradient(135deg, #111, #444);
+  color: #fff; text-align: center; padding: 70px 20px;
+}
+.hero .cta {
+  display: inline-block; margin-top: 16px; padding: 12px 20px;
+  text-decoration: none; border-radius: 10px; background: #ffd60a; color: #111; font-weight: 700;
+}
+.grid {
+  display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  padding: 30px; max-width: 1100px; margin: 0 auto;
+}
+.card { background: #fff; border-radius: 14px; padding: 14px; box-shadow: 0 10px 20px rgba(0,0,0,.08); }
+.card img { width: 100%; border-radius: 10px; }
+.card h3 { margin: 10px 0 6px; }
+.card p { margin: 0 0 12px; color: #555; }
+.card button {
+  width: 100%; padding: 10px 14px; border: 0; border-radius: 10px; cursor: pointer; font-weight: 700;
+  background: #111; color: #fff;
+}
+footer { text-align: center; padding: 30px; color: #666; }
